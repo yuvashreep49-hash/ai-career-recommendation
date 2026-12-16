@@ -44,33 +44,6 @@ Integrated PostgreSQL to store student profiles and recommendations.
 Built a React and TypeScript frontend with profile submission, recommendation display, and student history navigation.
 Connected the frontend and backend to create a working full-stack application.
 
-Project Structure : 
-
-career_recommendation/
-│
-├── backend/
-│   ├── main.py
-│   ├── database.py
-│   ├── models.py
-│   ├── recommendation.py
-│   ├── career_skills.py
-│   └── requirements.txt
-│
-├── dataset/
-│   ├── Career_Path_Dataset_with_Career.csv
-│   └── cleaned_career_dataset.csv
-│
-├── saved_model/
-│
-├── frontend/
-│   ├── src/
-│   │   ├── App.tsx
-│   │   ├── App.css
-│   │   └── main.tsx
-│   └── package.json
-│
-└── README.md
-
 Project Outcome
 
 The project provides a working full-stack application that connects student profile collection, career matching, skill gap identification, and database-based history management in one system. It also provided practical experience in Python programming, API development, database integration, frontend development, data preprocessing, and recommendation system implementation.
