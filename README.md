@@ -29,7 +29,7 @@ Backend: Python, FastAPI
 Database: PostgreSQL
 Database Integration: SQLAlchemy
 Data Processing: Pandas, NumPy
-Machine Learning: Scikit-learn (model experimentation)
+Machine Learning: Scikit-learn 
 
 Work Done Behind the Project : 
 
